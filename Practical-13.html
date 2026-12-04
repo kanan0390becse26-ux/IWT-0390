@@ -1,0 +1,148 @@
+<!-- Project: Cafe Menu | Practical 13 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafe Menu</title>
+<style>
+body {
+background-color: beige;
+margin: 0;
+}
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: saddlebrown;
+color: white;
+padding: 15px 30px;
+}
+header h1 {
+margin: 0;
+}
+header nav {
+display: flex;
+gap: 15px;
+}
+header a {
+color: white;
+text-decoration: none;
+}
+.special {
+display: flex;
+flex-direction: row-reverse;
+align-items: center;
+justify-content: center;
+gap: 25px;
+background-color: white;
+border: 2px solid saddlebrown;
+margin: 20px;
+padding: 20px;
+}
+.special .pic {
+display: flex;
+justify-content: center;
+align-items: center;
+width: 150px;
+height: 120px;
+background-color: orange;
+font-size: 20px;
+}
+.special .text {
+flex: 1;
+max-width: 400px;
+}
+.special h2 {
+margin-top: 0;
+}
+.menu {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+padding: 0 20px 20px 20px;
+}
+.category {
+flex: 1 1 280px;
+background-color: white;
+border: 1px solid gray;
+padding: 15px 20px;
+}
+.category h2 {
+margin-top: 0;
+color: saddlebrown;
+border-bottom: 2px solid saddlebrown;
+padding-bottom: 6px;
+}
+.dish {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 8px 0;
+border-bottom: 1px solid lightgray;
+}
+.dish span:last-child {
+color: green;
+font-weight: bold;
+}
+footer {
+text-align: center;
+background-color: saddlebrown;
+color: white;
+padding: 12px;
+}
+@media (max-width: 650px) {
+header {
+flex-direction: column;
+gap: 10px;
+}
+.special {
+flex-direction: column;
+text-align: center;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Brew and Bite</h1>
+<nav>
+<a href="#">Hot</a>
+<a href="#">Cold</a>
+<a href="#">Snacks</a>
+</nav>
+</header>
+<div class="special">
+<div class="text">
+<h2>Special of the Day</h2>
+<img src="cofi.jpg" alt="Cappuccino" height="100px" width="150px">
+<p>Hot cappuccino with a free cookie. Available till 6 PM.</p>
+</div>
+</div>
+<div class="menu">
+<div class="category">
+<h2>Hot Drinks</h2>
+<div class="dish"><span>Tea</span><span>Rs. 30</span></div>
+<div class="dish"><span>Coffee</span><span>Rs. 50</span></div>
+<div class="dish"><span>Cappuccino</span><span>Rs. 90</span></div>
+<div class="dish"><span>Hot Chocolate</span><span>Rs. 110</span></div>
+</div>
+<div class="category">
+<h2>Cold Drinks</h2>
+<div class="dish"><span>Lemonade</span><span>Rs. 60</span></div>
+<div class="dish"><span>Cold Coffee</span><span>Rs. 100</span></div>
+<div class="dish"><span>Mango Shake</span><span>Rs. 120</span></div>
+</div>
+<div class="category">
+<h2>Snacks</h2>
+<div class="dish"><span>Sandwich</span><span>Rs. 80</span></div>
+<div class="dish"><span>Samosa</span><span>Rs. 25</span></div>
+<div class="dish"><span>Brownie</span><span>Rs. 70</span></div>
+<div class="dish"><span>Noodles</span><span>Rs. 99</span></div>
+</div>
+</div>
+<footer>
+<p>Open daily 8 AM to 10 PM</p>
+</footer>
+</body>
+</html>

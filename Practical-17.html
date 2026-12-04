@@ -1,0 +1,157 @@
+<!-- Project: Education News | Practical 17 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Education News</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: aliceblue;
+}
+header {
+background-color: teal;
+color: white;
+text-align: center;
+padding: 25px;
+font-size: 2rem;
+}
+nav {
+background-color: black;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+font-weight: bold;
+}
+nav a:hover {
+color: orange;
+}
+.container {
+display: flex;
+padding: 2%;
+gap: 20px;
+}
+.main {
+background-color: white;
+width: 65%;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 2px 8px lightgray;
+}
+.side {
+background-color: lightcyan;
+width: 35%;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 2px 8px lightgray;
+}
+h2 {
+color: teal;
+border-bottom: 2px solid orange;
+padding-bottom: 10px;
+}
+h3 {
+color: darkslategray;
+}
+p {
+color: dimgray;
+line-height: 1.6;
+}
+p::first-letter {
+color: teal;
+font-size: 22px;
+}
+button {
+background-color: teal;
+color: white;
+padding: 12px 22px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background-color: darkgreen;
+}
+.notice {
+background-color: lightyellow;
+padding: 18px;
+text-align: center;
+margin: 20px;
+border-radius: 8px;
+color: darkslategray;
+}
+footer {
+background-color: black;
+color: white;
+text-align: center;
+padding: 18px;
+margin-top: 20px;
+}
+@media (max-width: 768px) {
+.container {
+flex-direction: column;
+}
+.main, .side {
+width: auto;
+}
+}
+@media (max-width: 480px) {
+nav a {
+display: block;
+margin: 10px;
+}
+header {
+font-size: 1.4rem;
+}
+}
+</style>
+</head>
+<body>
+<header>
+EDUCATION NEWS
+<img src="edu.png" alt="Education logo" height="100px" width="150px">
+<p style="color:white; font-size:16px;">
+Your Daily Source of Educational Updates
+</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Exams</a>
+<a href="#">Results</a>
+<a href="#">Careers</a>
+</nav>
+<div class="container">
+<div class="main">
+<h2>Latest Education Updates</h2>
+<h3>New Courses Available</h3>
+<p>Students can explore new courses and improve their knowledge with exciting learning opportunities.</p>
+<h3>University Results</h3>
+<p>Universities are announcing examination results. Students can check their latest academic updates.</p>
+<h3>Online Learning</h3>
+<p>Discover online learning platforms and improve your skills from anywhere.</p>
+<button>Read More</button>
+</div>
+<div class="side">
+<h2>Important Updates</h2>
+<p>Admission Notifications</p>
+<p>Scholarship News</p>
+<p>Entrance Exams</p>
+<p>Exam Time Tables</p>
+<p>Career Guidance</p>
+</div>
+</div>
+<div class="notice">
+<h3>Latest Announcement</h3>
+<p>Stay updated with the latest admissions, examinations and scholarship information!</p>
+</div>
+<footer>
+© 2026 Education News | All Rights Reserved
+</footer>
+</body>
+</html>

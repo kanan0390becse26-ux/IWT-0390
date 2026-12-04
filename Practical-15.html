@@ -1,0 +1,153 @@
+<!-- Project: Notice Board | Practical 15 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notice Board</title>
+<style>
+.right-img {
+position: absolute;
+right: 15px;
+top: 10px;
+width: 120px;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: whitesmoke;
+margin: 0;
+}
+header {
+background-color: navy;
+color: white;
+text-align: center;
+padding: 15px;
+position: relative;
+}
+nav {
+background-color: steelblue;
+text-align: center;
+}
+nav a {
+display: inline-block;
+color: white;
+text-decoration: none;
+padding: 12px 20px;
+}
+nav a:hover {
+background-color: navy;
+}
+nav a:active {
+background-color: black;
+}
+.box {
+background-color: white;
+border: 1px solid gray;
+width: 80%;
+margin: 20px auto;
+padding: 15px;
+}
+h2::before {
+content: "» ";
+color: red;
+}
+h2::after {
+content: "";
+display: block;
+width: 60px;
+height: 3px;
+background-color: orange;
+margin-top: 5px;
+}
+.notices {
+list-style: none;
+padding: 0;
+}
+.notices li {
+padding: 10px;
+border-bottom: 1px solid lightgray;
+}
+.notices li::before {
+content: "\2714 ";
+color: green;
+}
+.notices li:first-child {
+font-weight: bold;
+}
+.notices li:nth-child(even) {
+background-color: lightyellow;
+}
+.notices li:last-child {
+border-bottom: none;
+}
+.notices li:hover {
+background-color: lightblue;
+}
+.new::after {
+content: "NEW";
+background-color: red;
+color: white;
+font-size: 12px;
+padding: 2px 6px;
+margin-left: 10px;
+}
+.intro::first-letter {
+font-size: 200%;
+color: darkred;
+}
+.intro::first-line {
+font-weight: bold;
+}
+.quote {
+font-style: italic;
+}
+.quote::before {
+content: "\201C";
+font-size: 30px;
+}
+.quote::after {
+content: "\201D";
+font-size: 30px;
+}
+a:link {
+color: white;
+}
+a:visited {
+color: purple;
+}
+::selection {
+background-color: yellow;
+color: black;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Campus Notice Board</h1>
+<img src="uni.jpg" alt="Notice board" class="right-img">
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">Notices</a>
+<a href="#">Events</a>
+<a href="#">Contact</a>
+</nav>
+<div class="box">
+<h2>About</h2>
+<p class="intro">This board shows all important updates for students. Check it daily so that you never miss a date or an event.</p>
+</div>
+<div class="box">
+<h2>Latest Notices</h2>
+<ul class="notices">
+<li class="new">Mid-term exams start on 8 December</li>
+<li>Library will stay open till 8 PM</li>
+<li>Hackathon registration is open</li>
+<li>Fee last date is 30 November</li>
+</ul>
+</div>
+<div class="box">
+<h2>Thought of the Day</h2>
+<p class="quote">Small steps every day make big results</p>
+</div>
+</body>
+</html>

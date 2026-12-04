@@ -1,0 +1,125 @@
+<!-- Project: Daily News | Practical 14 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News</title>
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0px;
+font-size: 1rem;
+background-color: lightgray;
+}
+header {
+background-color: darkred;
+color: white;
+text-align: center;
+height: 18vh;
+}
+header h1 {
+margin: 0;
+padding-top: 4vh;
+font-size: 8vw;
+}
+nav {
+background-color: black;
+text-align: center;
+}
+nav a {
+display: block;
+color: white;
+text-decoration: none;
+padding: 0.7em;
+}
+.main {
+width: 100%;
+padding: 3%;
+}
+.side {
+width: 100%;
+padding: 3%;
+background-color: white;
+}
+.news {
+background-color: white;
+padding: 1em;
+margin-bottom: 1em;
+}
+.news h3 {
+margin-top: 0;
+}
+footer {
+background-color: darkred;
+color: white;
+text-align: center;
+padding: 1em;
+}
+@media (min-width: 600px) {
+header h1 {
+font-size: 5vw;
+}
+nav a {
+display: inline-block;
+}
+}
+@media (min-width: 900px) {
+header h1 {
+font-size: 3vw;
+}
+.main {
+width: 70%;
+float: left;
+}
+.side {
+width: 30%;
+float: left;
+min-height: 60vh;
+}
+footer {
+clear: both;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Daily News</h1>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">India</a>
+<a href="#">Sports</a>
+<a href="#">Tech</a>
+</nav>
+<div class="main">
+<div class="news">
+<h3>Exam Dates Announced</h3>
+<img src="ex.avif" height="100px" width="100px" alt="Exam news">
+<p>Final exams will start from 10 December.</p>
+</div>
+<div class="news">
+<h3>Cricket Series Won</h3>
+<img src="sp.avif" height="100px" width="100px" alt="Cricket news">
+<p>The home team won the series 2 to 1.</p>
+</div>
+<div class="news">
+<h3>New Metro Line</h3>
+<img src="metro.jpeg" height="100px" width="100px" alt="Metro news">
+<p>The new line connects the university to the station.</p>
+</div>
+</div>
+<div class="side">
+<h3>Trending</h3>
+<p>1. Job fair next month</p>
+<p>2. Library timings changed</p>
+<p>3. Weather update</p>
+</div>
+<footer>
+<p>Daily News 2026</p>
+</footer>
+</body>
+</html>

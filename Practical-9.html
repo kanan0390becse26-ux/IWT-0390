@@ -1,0 +1,58 @@
+<!-- Project: Student Portal | Practical 9 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal - Course Registration</title>
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+<header>
+<img src="uni.jpg" height="150px" width="150px" alt="Chitkara University">
+<h1>Chitkara University Student Portal</h1>
+<nav aria-label="Main Menu">
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#courses" aria-current="page">Course Registration</a></li>
+<li><a href="#grades">Grades</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<section>
+<h2>Register for Classes</h2>
+<form>
+<div>
+<label for="name">Full Name (required)</label>
+<input type="text" id="name" name="name" required>
+</div>
+<div>
+<label for="major">Select Major</label>
+<select id="major" name="major">
+<option value="cs">Computer Science</option>
+<option value="eng">Engineering</option>
+<option value="art">Fine Arts</option>
+</select>
+</div>
+<fieldset>
+<legend>Class Preference</legend>
+<input type="radio" id="hosteller" name="mode" value="hosteller" checked>
+<label for="hosteller">hosteller</label><br>
+<input type="radio" id="dayscholar" name="mode" value="dayscholar">
+<label for="dayscholar">dayscholar</label>
+</fieldset>
+<button type="submit">Submit Registration</button>
+</form>
+</section>
+<aside>
+<h2>Campus News</h2>
+<img src="uni3.webp" alt="Campus news" height="100px" width="150px">
+<p>The library is open until midnight this week. <a href="#hours">View library hours</a>.</p>
+</aside>
+</main>
+<footer>
+<p>&copy; 2026 Chitkara University | <a href="#help">Student Help Desk</a></p>
+</footer>
+</body>
+</html>

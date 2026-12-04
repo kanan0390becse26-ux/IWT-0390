@@ -1,0 +1,113 @@
+<!-- Project: Student Profile | Practical 11 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Student Profile</title>
+<style>
+body {
+background-color: lightgray;
+margin: 0;
+}
+header {
+background-color: navy;
+color: white;
+text-align: center;
+padding: 20px;
+}
+h1, h2 {
+text-align: center;
+}
+h2 {
+color: navy;
+}
+.section {
+background-color: white;
+border: 1px solid gray;
+width: 80%;
+margin: 15px auto;
+padding: 15px;
+}
+.section h2 {
+color: green;
+}
+#contact h2 {
+color: red;
+}
+.featured {
+color: purple;
+}
+.section p {
+line-height: 1.6;
+}
+h2 + p {
+font-style: italic;
+}
+p.highlight {
+background-color: yellow;
+}
+table {
+margin: auto;
+border-collapse: collapse;
+}
+th {
+background-color: lightgray;
+}
+td, th {
+padding: 8px 14px;
+}
+ul > li {
+list-style-type: square;
+}
+li {
+color: gray;
+}
+.skill {
+color: green;
+}
+</style>
+</head>
+<body>
+<header>
+<h1 id="name">Kanan Tewatia</h1>
+<p>BTech CSE | Semester 1 | Chitkara University</p>
+</header>
+<div class="section featured">
+<h2>About Me</h2>
+<p>I am a first-semester BTech CSE core student who enjoys building small web pages.</p>
+<p class="highlight">Goal: to make a proper functional website myself.</p>
+</div>
+<div class="section">
+<h2>Subjects</h2>
+<table border="1">
+<tr>
+<th>Subject</th>
+</tr>
+<tr>
+<td>IWT</td>
+</tr>
+<tr>
+<td>LAC</td>
+</tr>
+<tr>
+<td>SPC</td>
+</tr>
+</table>
+</div>
+<div class="section">
+<h2>Skills</h2>
+<ul>
+<li>Teamwork</li>
+<li class="skill">HTML</li>
+<li class="skill" id="top-skill">C Programming</li>
+</ul>
+</div>
+<div class="section" id="contact">
+<h2>Contact</h2>
+<p>You can reach me through the links below.</p>
+<ul>
+<li><a href="mailto:kanan@example.com">kanan@example.com</a></li>
+</ul>
+</div>
+</body>
+</html>
